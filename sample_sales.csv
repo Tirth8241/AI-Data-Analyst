@@ -1,0 +1,13 @@
+date,region,category,product,sales,profit,quantity,discount,customer_segment
+2025-01-03,North,Technology,Laptop,2400,420,3,0.05,Enterprise
+2025-01-05,South,Furniture,Chair,650,95,10,0.10,Consumer
+2025-01-09,East,Office Supplies,Paper,180,42,30,0.00,Small Business
+2025-01-12,West,Technology,Monitor,980,210,5,0.08,Consumer
+2025-02-02,North,Furniture,Desk,1250,260,4,0.12,Enterprise
+2025-02-10,South,Technology,Tablet,1120,190,7,0.05,Small Business
+2025-02-17,East,Furniture,Bookshelf,760,140,3,0.15,Consumer
+2025-03-01,West,Office Supplies,Ink,430,115,20,0.02,Enterprise
+2025-03-07,North,Technology,Phone,1560,330,8,0.07,Consumer
+2025-03-13,South,Office Supplies,Binder,240,55,25,0.00,Small Business
+2025-04-04,East,Technology,Laptop,3100,590,4,0.04,Enterprise
+2025-04-15,West,Furniture,Chair,720,120,9,0.10,Consumer
